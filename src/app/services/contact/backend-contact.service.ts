@@ -27,7 +27,7 @@ export class BackendContactService implements ContactService {
 
   getClientInfo(): Observable<any> {
     // const ipServiceURL = 'http://ip-api.com/json';
-    const ipServiceURL = 'https://ipinfo.io/json?token=003bc8fb72c569';
+    const ipServiceURL = 'https://ipinfo.io/json';
     return this.http.get<IpInfoResponse>(ipServiceURL).pipe(
       // map(response => IpInfoConverter.convert(response))
     );
